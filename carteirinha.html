@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carteirinha Estudante</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    background-color: #1a0a2e;
+    background-image:
+      radial-gradient(ellipse at 20% 30%, rgba(90, 20, 160, 0.35) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 70%, rgba(60, 10, 120, 0.4) 0%, transparent 55%),
+      radial-gradient(ellipse at 50% 10%, rgba(130, 40, 200, 0.2) 0%, transparent 50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .card {
+    background: #c8ff00;
+    border-radius: 22px;
+    padding: 36px 32px 32px;
+    width: 340px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    box-shadow:
+      0 0 60px rgba(200, 255, 0, 0.18),
+      0 20px 60px rgba(0,0,0,0.5);
+    animation: floatIn 0.7s cubic-bezier(.22,1,.36,1) both;
+  }
+
+  @keyframes floatIn {
+    from { opacity: 0; transform: translateY(30px) scale(0.97); }
+    to   { opacity: 1; transform: translateY(0) scale(1); }
+  }
+
+  .icon-circle {
+    width: 58px;
+    height: 58px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 900;
+    color: #c8ff00;
+    flex-shrink: 0;
+  }
+
+  .icon-circle span {
+    color: #1a0a2e;
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 1;
+    margin-top: -2px;
+  }
+
+  .status-block {
+    text-align: center;
+  }
+
+  .status-label {
+    font-family: 'Syne', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: #1a0a2e;
+    line-height: 1.25;
+  }
+
+  .validity-badge {
+    display: inline-block;
+    background: #1a0a2e;
+    color: #c8ff00;
+    font-family: 'Syne', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 30px;
+    margin-top: 8px;
+    letter-spacing: 0.5px;
+  }
+
+  .divider {
+    width: 100%;
+    height: 1.5px;
+    background: rgba(26, 10, 46, 0.2);
+    border-radius: 2px;
+  }
+
+  .info-block {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .info-row {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .info-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(26, 10, 46, 0.55);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+
+  .info-value {
+    font-size: 14.5px;
+    font-weight: 500;
+    color: #1a0a2e;
+    line-height: 1.4;
+    word-break: break-all;
+  }
+
+  .info-value.name {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    word-break: normal;
+  }
+
+  .code-row {
+    background: rgba(26, 10, 46, 0.1);
+    border-radius: 10px;
+    padding: 10px 14px;
+  }
+
+  .code-row .info-value {
+    font-family: monospace;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="icon-circle">
+    <span>✓</span>
+  </div>
+
+  <div class="status-block">
+    <div class="status-label">Carteirinha de Estudante</div>
+    <div class="validity-badge">Válida até 31/03/2026</div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="info-block">
+    <div class="info-row">
+      <span class="info-label">Nome</span>
+      <span class="info-value name">Maria Júlia Castro Barboza Dias Nôvo</span>
+    </div>
+
+    <div class="info-row">
+      <span class="info-label">Instituição de Ensino</span>
+      <span class="info-value">Universidade Católica de Pernambuco</span>
+    </div>
+
+    <div class="info-row code-row">
+      <span class="info-label">Código de uso</span>
+      <span class="info-value">r1j6TmKn56yOKL2Cf4I71</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
